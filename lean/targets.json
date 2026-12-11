@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-054637-61E3-StrongerLowerBoundForNonbentComponentsInDimensionEight",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Can the lower bound of $21$ on the number of nontrivial non-bent components of a quadratic APN map be improved in dimension eight? Does there exist a natural number $L>21$ such that $|N_F|\\ge L$ for every quadratic APN map $F\\colon V\\to V$, where $V=\\mathbb{F}_2^8$?",
+          "title": "A stronger lower bound for non-bent components in dimension eight",
+          "value": "A uniform improvement in dimension eight sharpens the restriction on the number of bent components in quadratic almost perfect nonlinear maps. It rules out the equality case highlighted by the authors."
+        },
+        "zh": {
+          "statement": "八维二次 APN 映射的非平凡非弯曲分量数下界 $21$ 能否提高？令 $V=\\mathbb{F}_2^8$。是否存在自然数 $L>21$，使得对每一个二次 APN 映射 $F\\colon V\\to V$，都有 $|N_F|\\ge L$？",
+          "title": "八维二次 APN 映射的非平凡非弯曲分量数下界",
+          "value": "在八维取得统一的更强下界，可以进一步限制二次几乎完美非线性映射的弯曲分量数，并排除原作者特别指出的等号情形。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Sophie Hannah Bénéteau",
+          "Nicolas Goluboff",
+          "Lukas Kölsch",
+          "Divyesh Vaghasiya"
+        ],
+        "locator": "Section Six, Open Problem Six dot Two, first alternative and the preceding discussion of dimension eight, page thirteen. The lower bound is Theorem Three dot Nine, page nine.",
+        "path": "README.md",
+        "prior_credit": "The four paper authors gave the lower bound and asked for an improvement or an equality example. The cited TrureTuring dossier gives a prior written proof of a stronger bound in dimension eight. Its proof uses the Kasami–Tokura classification of low-weight Reed–Muller codewords.",
+        "revision": "e00fa88fac40b2dd26d077bfa282ee74f4c84007",
+        "sha256": "1a921ae12d8ebfbd2bc7be483d8608f929885ae9db961bee342fe91816c48424"
+      },
+      "state": "preparing",
+      "target_digest": "c779973abb665379d56f242e44e4071e780cf6f2a8dcc6f91bfec37916c9bb65"
+    }
+  }
 }
