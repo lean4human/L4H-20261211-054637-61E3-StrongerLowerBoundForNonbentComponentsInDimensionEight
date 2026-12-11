@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The old bound cannot serve as the witness. Under the old lower bound, absence of equality gives twenty-two as a possible witness.",
+      "clause": "uniform-lower-bound",
+      "conclusion": "Twenty-one is strictly less than the chosen bound, and the component count for every qualifying map is at least that bound.",
+      "definitions": "The bound counts indices of nonzero components whose polar radical contains a nonzero direction.",
+      "dependencies": "Theorem Three dot Nine gives the benchmark in dimension eight. Its equality statement explains the example alternative in the question.",
+      "hypotheses": "The universal conclusion applies to each map with its bilinear polarization and the almost perfect nonlinear fiber condition.",
+      "nonvacuity": "The cubic example in Section Three supplies a qualifying map when the dimension is eight.",
+      "quantifiers": "The single natural number is chosen before the universal quantification over maps and their polarizations.",
+      "scope_and_credit": "The four paper authors specify the eight-dimensional equality case just before Open Problem Six dot Two. The registered claim takes the improvement direction for that case.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The ambient space includes the zero vector. The hypotheses and the count exclude zero only at the directions and indices specified in the source.",
+      "clause": "binary-domain",
+      "conclusion": "The bound covers all qualifying self-maps on this space, with the component indices drawn from its output dual.",
+      "definitions": "Functions on the eight-element coordinate index type with values in the field of two elements form the required eight-dimensional vector space.",
+      "dependencies": "The example using the field with two hundred fifty-six elements transfers along a binary linear isomorphism of vector spaces.",
+      "hypotheses": "The map is a self-map of the eight-dimensional binary vector space. The same field supplies scalar multiplication in both arguments of polarization.",
+      "nonvacuity": "There are two hundred fifty-six vectors, and the eight-dimensional binary field model is additively identified with this coordinate space.",
+      "quantifiers": "The input and output spaces are both fixed before choosing the bound and quantifying over maps.",
+      "scope_and_credit": "Page thirteen singles out dimension eight. The restriction to that dimension follows the authors’ discussion of the lower bound in Theorem Three dot Nine.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The constant value at zero appears in the identity and permits an arbitrary constant term in the original map.",
+      "clause": "quadratic-polarization",
+      "conclusion": "The identity fixes the value of the polarization at every pair, so a quadratic map contributes the count from its unique polarization.",
+      "definitions": "The nested linear maps are linear separately in the two variables. Each output component therefore has a bilinear scalar polar form.",
+      "dependencies": "The quadratic definition following Definition One dot Two uses a quadratic form plus an affine function in each component.",
+      "hypotheses": "For a map of Boolean degree at most two, polarization is bilinear. Conversely, a bilinear polarization leaves an affine remainder after reconstructing the quadratic terms in a basis.",
+      "nonvacuity": "The polarization of the cubic example has two terms, each involving squaring in one argument, which is binary linear.",
+      "quantifiers": "All candidate bilinear maps are quantified. The defining identity must hold for every pair of vectors in the input.",
+      "scope_and_credit": "The polarization identity is a coordinate realization of the original authors’ quadratic hypothesis and allows components of degree at most two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero direction is exempt, and output values with empty fibers are included in the universal quantifier.",
+      "clause": "apn-fibers",
+      "conclusion": "The implication uses a fiber bound of at most two, which is equivalent to almost perfect nonlinearity as defined in the paper.",
+      "definitions": "The set consists of points whose binary derivative equals the chosen output. Its natural cardinality is defined on the finite coordinate space.",
+      "dependencies": "Definition One dot One defines differential uniformity by the maximum of the same fiber sizes in nonzero directions.",
+      "hypotheses": "For a nonzero direction the translation by that direction pairs each nonempty fiber without fixed points. Hence a maximum of at most two is exactly two.",
+      "nonvacuity": "Every nonzero-direction derivative takes some output value. The cubic map in Example Three dot Ten satisfies the required bound.",
+      "quantifiers": "The fiber condition ranges over every nonzero input direction and every output value. The counted variable ranges over the entire input space.",
+      "scope_and_credit": "The hypothesis follows the original authors’ definition for binary self-maps and imposes no assumption that the map is a permutation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero index is omitted. The required direction is also nonzero because zero lies in every radical. A bent component is therefore omitted.",
+      "clause": "nonbent-component-count",
+      "conclusion": "The natural cardinality counts each nonzero non-bent component index once. The claimed bound is less than or equal to this count.",
+      "definitions": "The dot product identifies each paper index with a dual functional. Subtracting the constant value of each component derivative yields the polar form evaluated at that direction.",
+      "dependencies": "The Walsh definition and Parseval discussion on page one and Theorems Two dot Three and Two dot Four connect the direction space with bentness. Section Three defines the set of indices.",
+      "hypotheses": "For quadratic components the constant-derivative directions form the radical. The Walsh amplitude is sixteen for a zero-dimensional radical and is larger for a positive-dimensional radical.",
+      "nonvacuity": "The dot product identifies the finite output dual with the output space, giving two hundred fifty-five possible nonzero indices.",
+      "quantifiers": "The count ranges over nonzero output linear functionals. Each qualifying index has some nonzero radical direction annihilating the polar form against every input.",
+      "scope_and_credit": "The original authors count indices in Section Three. The fixed Trureturing dossier later gives thirty-three as a witness for the frozen improvement, using the low-weight classification of Kasami and Tokura.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2bd70d20cd7cc72e84d08a5bb294b027ca7cb77aa5e1a83daba1f42461d07d12",
+  "repository": "lean4human/L4H-20261211-054637-61E3-StrongerLowerBoundForNonbentComponentsInDimensionEight",
+  "reviewer_operation": "site-review-sgoWHAB483j3XHo-EeEeCwCJ9oIwDEuThR4HDxa0XTo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen prose and the proposition both fix dimension eight and quantify one improved natural lower bound before all quadratic almost perfect nonlinear maps. The polarization identity, derivative fiber conditions and indexed cardinality together retain all assumptions and the conclusion in the dimension-eight improvement raised immediately before and in Open Problem Six dot Two. Theorem Three dot Nine identifies twenty-one as the benchmark and the equality alternative as the opposite outcome for that dimension.",
+  "source_digest": "1a921ae12d8ebfbd2bc7be483d8608f929885ae9db961bee342fe91816c48424",
+  "target_id": "proposition"
+}

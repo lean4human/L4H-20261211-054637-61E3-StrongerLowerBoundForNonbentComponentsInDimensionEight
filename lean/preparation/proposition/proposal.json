@@ -1,0 +1,102 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Can the lower bound of $21$ on the number of nontrivial non-bent components of a quadratic APN map be improved in dimension eight? Does there exist a natural number $L>21$ such that $|N_F|\\ge L$ for every quadratic APN map $F\\colon V\\to V$, where $V=\\mathbb{F}_2^8$?",
+      "id": "uniform-lower-bound",
+      "lean_fragment": "  ∃ L : ℕ, 21 < L ∧\n    ∀ (F : V → V) (B : V →ₗ[ZMod 2] (V →ₗ[ZMod 2] V)),",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Does there exist a natural number $L>21$ such that $|N_F|\\ge L$ for every quadratic APN map $F\\colon V\\to V$, where $V=\\mathbb{F}_2^8$?",
+      "id": "binary-domain",
+      "lean_fragment": "  let V := Fin 8 → ZMod 2\n  ∃ L : ℕ, 21 < L ∧\n    ∀ (F : V → V) (B : V →ₗ[ZMod 2] (V →ₗ[ZMod 2] V)),",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "All vector additions are over $\\mathbb{F}_2$. A map $F$ is quadratic if its polarization $B_F(a,x)=F(a+x)+F(a)+F(x)+F(0)$ is bilinear. This is equivalent to each Boolean component being the sum of a quadratic form and an affine function.",
+      "id": "quadratic-polarization",
+      "lean_fragment": "    ∀ (F : V → V) (B : V →ₗ[ZMod 2] (V →ₗ[ZMod 2] V)),\n      (∀ a x : V, B a x = F (a + x) + F a + F x + F 0) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The APN condition requires $|\\{x\\in V:F(x+a)+F(x)=z\\}|\\le 2$ for every $a\\in V\\setminus\\{0\\}$ and every $z\\in V$.",
+      "id": "apn-fibers",
+      "lean_fragment": "      (∀ a : V, a ≠ 0 → ∀ z : V,\n        ({x : V | F (x + a) + F x = z} : Set V).ncard ≤ 2) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Index components by linear functionals $b\\in V^*$. The dot product identifies these functionals with the vectors used as indices in the paper. A component $b\\circ F$ is bent if its Walsh coefficients all have absolute value $16$. For quadratic components, failure of bentness is equivalent to having a nonzero vector in the radical of the component's polar form. Thus the set of indices of nontrivial non-bent components is\n\n$$N_F=\\{b\\in V^*\\setminus\\{0\\}:\\ \\exists a\\in V\\setminus\\{0\\},\\ \\forall x\\in V,\\ b(B_F(a,x))=0\\}.$$",
+      "id": "nonbent-component-count",
+      "lean_fragment": "      L ≤ ({b : V →ₗ[ZMod 2] ZMod 2 |\n        b ≠ 0 ∧ ∃ a : V, a ≠ 0 ∧ ∀ x : V, b (B a x) = 0} : Set _).ncard",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-e00fa88fac40b2dd26d077bfa282ee74f4c84007",
+  "reading": {
+    "en": {
+      "contribution": "This formulation asks for one natural number greater than twenty-one that bounds the nontrivial non-bent component count from below for every quadratic almost perfect nonlinear self-map of the eight-dimensional binary vector space. It counts nonzero output linear functionals whose component polar form has a nonzero radical direction.",
+      "credit": "Sophie Hannah Bénéteau, Nicolas Goluboff, Lukas Kölsch, and Divyesh Vaghasiya established the original lower bound and asked for an improvement or an equality example. The cited Trureturing dossier gives a later written lower bound of thirty-three in dimension eight and credits Kasami and Tokura for the low-weight Reed–Muller classification it uses.",
+      "motivation": "The original authors identified dimension eight as the only dimension in which equality in their general lower bound was possible. The bound there is twenty-one. Improving it would rule out that equality case and tighten the restrictions on the Walsh spectra of quadratic almost perfect nonlinear maps.",
+      "statement": "Can the lower bound of $21$ on the number of nontrivial non-bent components of a quadratic APN map be improved in dimension eight? Does there exist a natural number $L>21$ such that $|N_F|\\ge L$ for every quadratic APN map $F\\colon V\\to V$, where $V=\\mathbb{F}_2^8$?",
+      "title": "A stronger lower bound for non-bent components in dimension eight"
+    },
+    "zh": {
+      "contribution": "这一形式化询问是否存在同一个大于二十一的自然数，使其成为所有八维二元向量空间上二次几乎完美非线性自映射的非平凡非弯曲分量数下界。计数对象是分量极化形式的根空间含有非零方向的非零输出线性泛函。",
+      "credit": "Sophie Hannah Bénéteau、Nicolas Goluboff、Lukas Kölsch 和 Divyesh Vaghasiya 给出原下界，并询问能否改进或找到达到等号的实例。所引 Trureturing 档案后来给出八维下界三十三的书面证明，使用了 Kasami 和 Tokura 的低重量 Reed–Muller 码字分类。",
+      "motivation": "原作者指出，他们的一般下界只有在八维才可能取到，八维的下界是二十一。提高八维下界便能排除该等号情形，并进一步限制二次几乎完美非线性映射的沃尔什谱。",
+      "statement": "八维二次 APN 映射的非平凡非弯曲分量数下界 $21$ 能否提高？令 $V=\\mathbb{F}_2^8$。是否存在自然数 $L>21$，使得对每一个二次 APN 映射 $F\\colon V\\to V$，都有 $|N_F|\\ge L$？",
+      "title": "八维二次 APN 映射的非平凡非弯曲分量数下界"
+    }
+  },
+  "repository": "lean4human/L4H-20261211-054637-61E3-StrongerLowerBoundForNonbentComponentsInDimensionEight",
+  "review_scope": {
+    "boundary_cases": "The old value of twenty-one is excluded as a bound witness. The trivial component index and zero radical direction are excluded, and every derivative value is tested for nonzero directions.",
+    "correspondence": {
+      "conclusion": "One natural number strictly larger than twenty-one is a lower bound for the number of nontrivial non-bent components of every such map.",
+      "correspondence": "The Lean existential quantifier precedes the map quantifier. Its first inequality enforces strict improvement and its last inequality compares the bound with the natural cardinality of the component index set.",
+      "definitions": "Quadraticity is encoded by the bilinear polarization of the map. The dual component index is identified with the original vector index by the dot product. The radical test expresses non-bentness for these quadratic components.",
+      "hypotheses": "The input and output are eight-dimensional binary spaces. The map is quadratic and every derivative fiber in a nonzero direction has at most two elements.",
+      "reviewer": "site-review-sgoWHAB483j3XHo-EeEeCwCJ9oIwDEuThR4HDxa0XTo",
+      "scope": "The question concerns improving the dimension-eight instance of Theorem Three dot Nine mentioned immediately before Open Problem Six dot Two. An equality example at twenty-one would refute this proposition, as also seen in the first amplitude case of Open Problem Six dot One for quadratic maps.",
+      "source_statement": "Page thirteen of the third arXiv version singles out twenty-one in dimension eight just before Open Problem Six dot Two asks for improved bounds or equality examples."
+    },
+    "dependencies": "The source interpretation uses Definition One dot One, the Walsh and quadratic definitions on page one, Theorems Two dot Three and Two dot Four, the definition in Section Three, and Theorem Three dot Nine. The target uses Mathlib for binary linear maps and natural cardinalities.",
+    "domains": "The coordinate space has eight coordinates in the field of two elements. Component indices belong to the output dual, and the lower bound is a natural number.",
+    "nonvacuity": "Example Three dot Ten gives the cubic on the field with two hundred fifty-six elements. Identifying that field with the binary coordinate space transports a quadratic almost perfect nonlinear self-map to this domain.",
+    "preparer": "site-publication-e00fa88fac40b2dd26d077bfa282ee74f4c84007",
+    "reviewer": "site-review-sgoWHAB483j3XHo-EeEeCwCJ9oIwDEuThR4HDxa0XTo",
+    "source_sha256": "1a921ae12d8ebfbd2bc7be483d8608f929885ae9db961bee342fe91816c48424",
+    "target_digest": "c779973abb665379d56f242e44e4071e780cf6f2a8dcc6f91bfec37916c9bb65"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Sophie Hannah Bénéteau",
+      "Nicolas Goluboff",
+      "Lukas Kölsch",
+      "Divyesh Vaghasiya"
+    ],
+    "locator": "Section Six, Open Problem Six dot Two, first alternative and the preceding discussion of dimension eight, page thirteen. The lower bound is Theorem Three dot Nine, page nine.",
+    "path": "README.md",
+    "prior_credit": "The four paper authors gave the lower bound and asked for an improvement or an equality example. The cited TrureTuring dossier gives a prior written proof of a stronger bound in dimension eight. Its proof uses the Kasami–Tokura classification of low-weight Reed–Muller codewords.",
+    "revision": "e00fa88fac40b2dd26d077bfa282ee74f4c84007",
+    "sha256": "1a921ae12d8ebfbd2bc7be483d8608f929885ae9db961bee342fe91816c48424"
+  },
+  "source_digest": "1a921ae12d8ebfbd2bc7be483d8608f929885ae9db961bee342fe91816c48424",
+  "sources": {
+    "README.md": {
+      "sha256": "1a921ae12d8ebfbd2bc7be483d8608f929885ae9db961bee342fe91816c48424"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  let V := Fin 8 → ZMod 2\n  ∃ L : ℕ, 21 < L ∧\n    ∀ (F : V → V) (B : V →ₗ[ZMod 2] (V →ₗ[ZMod 2] V)),\n      (∀ a x : V, B a x = F (a + x) + F a + F x + F 0) →\n      (∀ a : V, a ≠ 0 → ∀ z : V,\n        ({x : V | F (x + a) + F x = z} : Set V).ncard ≤ 2) →\n      L ≤ ({b : V →ₗ[ZMod 2] ZMod 2 |\n        b ≠ 0 ∧ ∃ a : V, a ≠ 0 ∧ ∀ x : V, b (B a x) = 0} : Set _).ncard\n",
+    "state": "preparing",
+    "target_digest": "c779973abb665379d56f242e44e4071e780cf6f2a8dcc6f91bfec37916c9bb65"
+  },
+  "target_id": "proposition"
+}
